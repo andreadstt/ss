@@ -20,7 +20,7 @@ from urllib.parse import urlparse
 TEST_MODE = False
 
 # ===== Konfigurasi =====
-DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1531717549358710844/sGgpcpvYX1e-vtr0810aWBmb2ZkMLUq0zA5Lo_3c-seimV9XBYiu6ih7MMeXiXUn9IqJ"
+DISCORD_WEBHOOK = ""
 MAX_FILE_SIZE = 9 * 1024 * 1024
 
 # ===== Helper: Output Directory =====
